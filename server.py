@@ -122,8 +122,5 @@ if __name__ == '__main__':
         local_ip = '127.0.0.1'
 
     PORT = 5000
-    print(f'\n✅  Replay Map →  http://localhost:{PORT}')
-    print(f'    On network:     http://{local_ip}:{PORT}')
-    print(f'\n👉  Give Alex:     http://{local_ip}:{PORT}/stream\n')
 
     app.run(host='0.0.0.0', port=PORT, debug=False, use_reloader=False, threaded=True)
