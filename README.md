@@ -132,7 +132,6 @@ replay-frontend/
 ├── public/
 │   ├── index.html     ← Full-screen map UI with SSE client
 │   └── map.png        ← Venue floor plan image
-├── requirements.txt
 └── README.md
 ```
 
